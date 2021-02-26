@@ -6,12 +6,12 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/0109/232350_635a122a_68305.jpeg "bamboo-leaf.jpg")
 
 # bamboo-leaf代码结构
-bamboo-leaf</br>
-----bamboo-leaf-server</br>
-----bamboo-leaf-client</br>
-----bamboo-leaf-core</br>
-----bamboo-leaf-autoconfigure</br>
-----bamboo-leaf-demo</br>
+bamboo-leaf<br/>
+----bamboo-leaf-server<br>
+----bamboo-leaf-client<br>
+----bamboo-leaf-core<br/>
+----bamboo-leaf-autoconfigure<br/>
+----bamboo-leaf-demo<br/>
 
 # bamboo-leaf接口列表
 ## 1、snowflake算法接口列表
